@@ -3,38 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>My First Web Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="task-one">
 
-  <div class="bubbles" aria-hidden="true">
-    <span></span><span></span><span></span><span></span><span></span><span></span>
-  </div>
+<body class="task-one">
 
   <header>
     <div class="wrap bar">
-      <a class="brand" href="my_first_page.html">Danish</a>
-   <nav>
-  <a href="my_first_page.html" class="here">First Page</a>
-  <a href="profile.html">Profile</a>
-  <a href="responsive_cards.html">Interests</a>
-  <a href="responsive_cards.html#feedback">Feedback</a>
-</nav>
+      <a class="brand" href="my_first_page.html">danish.</a>
+
+      <nav>
+        <a href="my_first_page.html" class="here" aria-current="page">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="responsive_cards.html">Interests</a>
+        <a href="responsive_cards.html#feedback">Feedback</a>
+      </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <h1>My First Web Page</h1>
-    <p class="lead">Welcome to my first website. It is a simple page made with HTML and CSS.</p>
+
+    <div class="intro">
+      <p class="small-text">A LITTLE INTRODUCTION</p>
+
+      <h1>My First Web Page</h1>
+
+      <p class="lead">
+        Hello! Welcome to my website.
+        This is where I share a little bit about myself,
+        my hobbies and what I'm learning.
+      </p>
+    </div>
 
     <section>
       <h2>My Hobby</h2>
-      <p>My favourite hobby is playing video games. I also enjoy exploring technology and learning new things about computers.</p>
+
+      <p>
+        I enjoy playing video games during my free time.
+        It's one of the ways I relax and have fun.
+        Apart from gaming, I also like exploring technology
+        and learning new things about computers.
+      </p>
     </section>
 
     <section>
-      <h2>What I Am Learning</h2>
+      <h2>What I'm Learning</h2>
+
+      <p>
+        I'm currently learning how to build websites.
+        So far, I've started with these three technologies:
+      </p>
+
       <ul>
         <li>HTML</li>
         <li>CSS</li>
@@ -44,20 +70,43 @@
 
     <section>
       <h2>My Favourite Animal</h2>
-      <p>One of my favourite animals is a cat. Cats are interesting and adorable animals.</p>
-      <img class="photo" src="images/cat.jpg" alt="A cute cat">
+
+      <p>
+        I'm a fan of cats. I think they're interesting,
+        adorable and sometimes quite funny.
+      </p>
+
+      <img
+        class="photo"
+        src="images/cat.jpg"
+        alt="A cat resting and looking at the camera"
+      >
     </section>
 
     <section>
-      <h2>Useful Website</h2>
-      <p>Click the link below to visit Google.</p>
-      <a class="button" href="https://www.google.com/" target="_blank" rel="noopener">Visit Google</a>
+      <h2>Something Useful</h2>
+
+      <p>
+        Google is one of the websites I often use
+        when searching for information.
+      </p>
+
+      <a
+        class="button"
+        href="https://www.google.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Visit Google</a>
     </section>
+
   </main>
 
   <footer>
-    <div class="wrap">© 2026 Muhammad Nur Danish</div>
+    <div class="wrap">
+      <p>© 2026 Muhammad Nur Danish</p>
+    </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
