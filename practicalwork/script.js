@@ -1,17 +1,3 @@
-/* =========================================================
-   script.js : Danish personal website
-
-   1  Theme (light / dark / auto)
-   2  Fade in on scroll
-   3  Ripple on menu links
-   4  Interest popup
-   5  Feedback form
-   6  Back to top
-
-   Every part checks that its elements exist,
-   so the same file works on all three pages.
-   ========================================================= */
-
 document.addEventListener('DOMContentLoaded', function () {
   'use strict';
 
@@ -312,8 +298,48 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
+  /* ---------- 7. Date and time (top of every page) ---------- */
+
+  function initClock() {
+    const header = document.querySelector('header');
+    if (!header) return;
+
+    const bar = make('div', 'clock-bar');
+    const inner = make('div', 'wrap clock-inner');
+    const date = make('time', 'clock-date');
+    const time = make('time', 'clock-time');
+
+    inner.appendChild(date);
+    inner.appendChild(time);
+    bar.appendChild(inner);
+    header.prepend(bar);
+
+    // Change 'en-GB' to 'ms-MY' to show the day and month in Malay
+    function update() {
+      const now = new Date();
+
+      date.textContent = now.toLocaleDateString('en-GB', {
+        weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+      });
+
+      time.textContent = now.toLocaleTimeString('en-US', {
+        hour: '2-digit', minute: '2-digit', hour12: true
+      });
+
+      date.dateTime = now.getFullYear() + '-' +
+        String(now.getMonth() + 1).padStart(2, '0') + '-' +
+        String(now.getDate()).padStart(2, '0');
+      time.dateTime = now.toTimeString().slice(0, 5);
+    }
+
+    update();
+    setInterval(update, 1000);
+  }
+
+
   /* ---------- Start everything ---------- */
 
+  initClock();
   initTheme();
   initReveal();
   initRipple();
